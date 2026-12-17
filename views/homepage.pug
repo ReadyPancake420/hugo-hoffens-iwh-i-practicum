@@ -1,0 +1,23 @@
+doctype html
+html(lang='en')
+  head
+    meta(charset='utf-8')
+    meta(name='viewport' content='width=device-width, initial-scale=1')
+    title= title
+    link(rel='stylesheet' href='/css/style.css')
+  body
+    main
+      a(href='/update-cobj') Add to this table
+      h1 Pets
+      table
+        thead
+          tr
+            th Name
+            th Species
+            th Bio
+        tbody
+          each record in records
+            tr
+              td= record.properties.name || ''
+              td= record.properties.species || ''
+              td= record.properties.bio || ''

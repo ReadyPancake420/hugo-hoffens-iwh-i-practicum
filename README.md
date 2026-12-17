@@ -6,6 +6,10 @@ To read the full directions, please go to the [practicum instructions](https://a
 
 **HubSpot developer test account — Pets list:** https://app.hubspot.com/contacts/52472427/objects/2-75063504/views/all/list
 
+## Run locally
+
+Run `npm install`. Create a `.env` file containing `HUBSPOT_ACCESS_TOKEN=your-token` and replace the placeholder with the credential for the test account. Do not commit this file. Run `node index.js` and open http://localhost:3000. Use **Add to this table** to create a pet and return to the table.
+
 ___
 ## Tips:
 - Commit to your repository often. Even if you make small tweaks to your code, it’s best to be committing to your repository frequently.
